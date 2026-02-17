@@ -1,0 +1,68 @@
+<html lang="en">
+<head>
+    <script src="https://cdn.quilljs.com/1.3.6/quill.js"></script>
+    <link href="https://cdn.quilljs.com/1.3.6/quill.snow.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <section id="notepad">
+        <div class="topbar">
+            <div class="menu">
+                <button id="newNote">New</button>
+                <button id="saveNoteButton">Save</button>
+                <button id="openNotes">Open</button>
+            </div>
+        </div>
+        <div class="section">
+
+
+        <div id="saveModal" class="modal">
+            <div class="modal-content">
+                <h3>Save Note</h3>
+                <input type="text" id="noteName" placeholder="Enter file name" maxlength="64" autocomplete="off" />
+                <div id="error"></div>
+                <div class="modal-buttons">
+                    <button id="saveNote">Save</button>
+                    <button id="closeModal">Cancel</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="NewModal" class="new-modal">
+            <div class="modal-content">
+                <h3>New Note</h3>
+                <p>Are you sure you want to create a new note? You will lose any unsaved work.</p>
+                <div class="modal-buttons">
+                    <button id="makeNewNote">Ok</button>
+                    <button id="closeNewModal">Cancel</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="DeleteNoteModal" class="new-modal">
+            <div class="modal-content">
+                <h3>Delete Note</h3>
+                <p>Are you sure you want to delete this note?</p>
+                <div class="modal-buttons">
+                    <button id="deleteNote">Ok</button>
+                    <button id="closeDeleteNoteModal">Cancel</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="fileSelectModal" class="files-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Select a File</h3>
+                <button id="closeFileModal">✖</button>
+            </div>
+            <div id="fileList" class="file-list"></div>
+        </div>
+    </div>
+
+        <div id="editor"></div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
